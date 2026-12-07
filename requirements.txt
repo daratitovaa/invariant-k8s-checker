@@ -1,0 +1,4 @@
+ruamel.yaml==0.18.5
+networkx==3.2.1
+click==8.1.7
+requests==2.31.0
